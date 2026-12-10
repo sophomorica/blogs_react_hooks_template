@@ -27,5 +27,17 @@
     "not dead",
     "not ie <= 11",
     "not op_mini all"
-  ]
+  ],
+  "resolutions": {
+    "body-parser": "1.20.9",
+    "browserslist": "4.28.7",
+    "shell-quote": "1.9.0",
+    "form-data": "2.5.6",
+    "minimatch": "3.1.4",
+    "ansi-html": "0.0.8",
+    "qs": "6.5.3",
+    "loader-utils": "1.4.2",
+    "follow-redirects": "1.14.7",
+    "trim": "0.0.3"
+  }
 }
